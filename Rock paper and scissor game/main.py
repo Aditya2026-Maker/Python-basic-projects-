@@ -20,14 +20,17 @@ while True:
 
     if user_input=="rock" and computer_pick=="scissor":
         print("you won")
+        user_wins+=1
         continue
 
     elif user_input=="paper" and computer_pick=="rock":
         print("you won")
+        user_wins+=1
         continue
 
     elif user_input=="scissor" and computer_pick=="paper":
         print("you won")
+        user_wins+=1
         continue
 
     else:

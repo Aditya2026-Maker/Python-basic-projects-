@@ -23,19 +23,13 @@ The game asks the player a series of questions, checks their answers, and displa
 
 ## 🚀 How to Run
 
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
-
-2. Navigate to the project folder:
+1. Navigate to the project folder:
 
    ```bash
    cd Basic-Quiz-Game
    ```
 
-3. Run the Python program:
+2. Run the Python program:
 
    ```bash
    python main.py
@@ -70,3 +64,7 @@ Basic-Quiz-Game/
 ---
 
 **Built as part of my Python learning journey.** 🐍
+
+#Author
+Aditya Mishra
+

@@ -52,7 +52,7 @@ python pig.py
 
 ## 👨‍💻 Author
 
-Developed as part of my Python programming journey.
+Aditya
 
 ---
 

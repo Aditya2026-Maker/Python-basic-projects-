@@ -33,26 +33,19 @@ Madlib generator/
 ```
 
 ## ▶️ How to Run
-
-1. Clone this repository:
-
-   ```bash
-   git clone <your-repository-url>
-   ```
-
-2. Navigate to the project directory:
+1. Navigate to the project directory:
 
    ```bash
    cd "Madlib generator"
    ```
 
-3. Run the Python program:
+2. Run the Python program:
 
    ```bash
    python main.py
    ```
 
-4. Enter the requested words and enjoy your generated story!
+3. Enter the requested words and enjoy your generated story!
 
 ## 📚 Concepts Practised
 
@@ -68,6 +61,7 @@ This project helped me practise Python fundamentals by combining user input, fil
 
 ---
 
-**Author:** Divak
+**Author:** 
+Aditya
 
 *Built as part of my Python project-based learning journey.*
